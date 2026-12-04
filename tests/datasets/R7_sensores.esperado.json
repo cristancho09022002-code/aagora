@@ -1,0 +1,10 @@
+{
+  "tipos": {
+    "timestamp": "fecha_hora",
+    "temperatura": "numerico_continuo",
+    "sensor": "categorico"
+  },
+  "aditiva": {
+    "temperatura": false
+  }
+}

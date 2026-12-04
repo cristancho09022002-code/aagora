@@ -1,0 +1,7 @@
+{
+  "tipos": {
+    "mes": "fecha",
+    "ingresos": "monetario",
+    "area": "categorico"
+  }
+}

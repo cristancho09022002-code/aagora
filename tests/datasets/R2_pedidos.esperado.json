@@ -1,0 +1,10 @@
+{
+  "tipos": {
+    "id": "identificador",
+    "fecha": "fecha",
+    "cliente_ciudad": "categorico",
+    "cliente_segmento": "categorico",
+    "n_items": "numerico_discreto",
+    "total": "monetario"
+  }
+}

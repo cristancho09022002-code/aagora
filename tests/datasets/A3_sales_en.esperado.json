@@ -1,0 +1,13 @@
+{
+  "tipos": {
+    "order_id": "identificador",
+    "created_at": "fecha_hora",
+    "store": "categorico",
+    "amount": "monetario",
+    "discount_pct": "porcentaje"
+  },
+  "separador": ",",
+  "hechos": {
+    "suma_amount": 978831.81
+  }
+}

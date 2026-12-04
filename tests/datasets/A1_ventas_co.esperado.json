@@ -1,0 +1,18 @@
+{
+  "tipos": {
+    "factura": "identificador",
+    "fecha": "fecha",
+    "ciudad": "categorico",
+    "producto": "categorico",
+    "cantidad": "numerico_discreto",
+    "valor_venta": "monetario",
+    "canal": "categorico"
+  },
+  "separador": ";",
+  "codificacion": "cp1252",
+  "hechos": {
+    "suma_valor_venta": 585308000,
+    "filas": 5000,
+    "categorias_canal_tras_agrupar": 2
+  }
+}

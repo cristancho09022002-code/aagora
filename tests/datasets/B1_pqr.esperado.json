@@ -1,0 +1,17 @@
+{
+  "tipos": {
+    "radicado": "identificador",
+    "fecha_radicacion": "fecha",
+    "tipo": "categorico",
+    "canal": "categorico",
+    "descripcion": "texto_libre"
+  },
+  "tema_verdadero_proporciones": {
+    "Demora en entrega": 0.296,
+    "Cobro indebido": 0.229,
+    "Producto defectuoso": 0.204,
+    "Información": 0.144,
+    "Felicitación": 0.127
+  },
+  "contiene_personales_en_texto": true
+}

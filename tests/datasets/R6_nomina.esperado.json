@@ -1,0 +1,17 @@
+{
+  "tipos": {
+    "cedula": "identificador",
+    "nombre_completo": "categorico",
+    "correo": "categorico",
+    "celular": "identificador",
+    "cargo": "categorico",
+    "salario": "monetario",
+    "fecha_ingreso": "fecha"
+  },
+  "personales": {
+    "cedula": "documento",
+    "nombre_completo": "nombre",
+    "correo": "correo",
+    "celular": "telefono"
+  }
+}

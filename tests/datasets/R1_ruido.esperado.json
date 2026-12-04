@@ -1,0 +1,12 @@
+{
+  "tipos": {
+    "columna_1": "numerico_continuo",
+    "fecha": "fecha",
+    "valor": "monetario",
+    "categoria": "categorico",
+    "comentario": "categorico",
+    "columna_6": "vacia"
+  },
+  "duplicados_exactos_minimo": 25,
+  "no_cae": true
+}

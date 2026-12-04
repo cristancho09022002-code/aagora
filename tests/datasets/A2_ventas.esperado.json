@@ -1,0 +1,16 @@
+{
+  "hoja": "Ventas 2026",
+  "filas_titulo": 3,
+  "fila_total_quitada": true,
+  "filas": 400,
+  "tipos": {
+    "fecha_pedido": "fecha",
+    "region": "categorico",
+    "vendedor": "categorico",
+    "unidades": "numerico_discreto",
+    "total": "monetario"
+  },
+  "hechos": {
+    "suma_total": 198300000
+  }
+}

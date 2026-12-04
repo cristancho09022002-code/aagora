@@ -1,0 +1,10 @@
+{
+  "tipos": {
+    "encuesta": "identificador",
+    "sede": "categorico",
+    "calificacion": "ordinal",
+    "nps": "ordinal",
+    "percepcion": "ordinal",
+    "comentario": "texto_libre"
+  }
+}
