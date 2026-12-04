@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.hypothesis/
+runs/
+*.pyc
+build/
+.env
+.streamlit/secrets.toml
